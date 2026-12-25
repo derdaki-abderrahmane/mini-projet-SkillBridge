@@ -114,5 +114,5 @@ middlewares d'accès (erreur 403 pour toute ressource non autorisée).
 
 ## Auteur
 
-Projet réalisé par **DERDAKI Abderrahmane** (compte GitHub : [derdaki-abderrahmane](https://github.com/derdaki-abderrahmane))
+Projet réalisé par **DERDAKI Abderrahmane** et **BOUMEDIENE HAMZA** (compte GitHub : [derdaki-abderrahmane](https://github.com/derdaki-abderrahmane))
 dans le cadre du module de développement Backend, ESTO Oujda.
