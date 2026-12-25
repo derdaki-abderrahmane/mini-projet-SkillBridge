@@ -8,7 +8,7 @@ Encadré par **Dr. Mohammed Berrahal**.
 > Exemple : un étudiant maîtrise PHP/Laravel et veut apprendre Photoshop ; un autre maîtrise Photoshop et veut apprendre PHP/Laravel.
 > SkillBridge les met en relation pour échanger leurs compétences gratuitement.
 
-Dépôt : https://github.com/derdaki011-crypto/mini-projet-SkillBridge
+Dépôt : https://github.com/derdaki-abderrahmane/mini-projet-SkillBridge
 
 ## Fonctionnalités
 
@@ -59,7 +59,7 @@ users 1──N notifications
 **Prérequis** : PHP 8.2, Composer, Git, XAMPP avec **MySQL démarré**.
 
 ```powershell
-git clone https://github.com/derdaki011-crypto/mini-projet-SkillBridge.git
+git clone https://github.com/derdaki-abderrahmane/mini-projet-SkillBridge.git
 cd mini-projet-SkillBridge
 composer install
 copy .env.example .env
@@ -114,5 +114,5 @@ middlewares d'accès (erreur 403 pour toute ressource non autorisée).
 
 ## Auteur
 
-Projet réalisé par **DERDAKI Abderrahmane** (compte GitHub : [derdaki011-crypto](https://github.com/derdaki011-crypto))
+Projet réalisé par **DERDAKI Abderrahmane** (compte GitHub : [derdaki-abderrahmane](https://github.com/derdaki-abderrahmane))
 dans le cadre du module de développement Backend, ESTO Oujda.
